@@ -376,5 +376,32 @@
   "tono": [
    "directo"
   ]
+ },
+ "2026-11-29": {
+  "angulos": [
+   "empresa_local",
+   "usos_gamer",
+   "cambio_plan",
+   "consejo_clave"
+  ],
+  "video": [
+   "tipografia_cinetica"
+  ],
+  "musica": [
+   "gaitera"
+  ],
+  "layouts": [
+   "marco_hilo",
+   "banda_diagonal",
+   "burbuja_mensaje"
+  ],
+  "paletas": [
+   "morado_intenso",
+   "degradado_indigo",
+   "claro_lila"
+  ],
+  "tono": [
+   "cercano"
+  ]
  }
 }
