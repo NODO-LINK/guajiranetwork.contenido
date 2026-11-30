@@ -403,5 +403,32 @@
   "tono": [
    "cercano"
   ]
+ },
+ "2026-11-30": {
+  "angulos": [
+   "cobertura",
+   "plan2",
+   "reporta_pago",
+   "consejo_router"
+  ],
+  "video": [
+   "barra_carga"
+  ],
+  "musica": [
+   "electro"
+  ],
+  "layouts": [
+   "noche_neon",
+   "numero_gigante",
+   "lista_checks"
+  ],
+  "paletas": [
+   "blanco_negro_acento",
+   "noche",
+   "lila_suave"
+  ],
+  "tono": [
+   "entusiasta"
+  ]
  }
 }
