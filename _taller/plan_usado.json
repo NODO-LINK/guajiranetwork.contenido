@@ -430,5 +430,32 @@
   "tono": [
    "entusiasta"
   ]
+ },
+ "2026-12-01": {
+  "angulos": [
+   "recordatorio_pago",
+   "consejo_reinicio",
+   "soporte",
+   "usos_familia"
+  ],
+  "video": [
+   "mosaico"
+  ],
+  "musica": [
+   "dembow"
+  ],
+  "layouts": [
+   "comparativa_columnas",
+   "titular_editorial",
+   "minimal_blanco"
+  ],
+  "paletas": [
+   "morado_intenso",
+   "claro_lila",
+   "degradado_indigo"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
