@@ -457,5 +457,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-02": {
+  "angulos": [
+   "comparar",
+   "recordatorio_pago",
+   "usos_casa",
+   "fibra"
+  ],
+  "video": [
+   "maquina_escribir"
+  ],
+  "musica": [
+   "gaitera"
+  ],
+  "layouts": [
+   "tarjeta_central",
+   "pasos_numerados",
+   "marco_hilo"
+  ],
+  "paletas": [
+   "lila_suave",
+   "noche",
+   "blanco_negro_acento"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
