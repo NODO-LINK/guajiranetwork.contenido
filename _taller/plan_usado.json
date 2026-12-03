@@ -484,5 +484,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-03": {
+  "angulos": [
+   "atencion",
+   "recordatorio_pago",
+   "instagram",
+   "consejo_clave"
+  ],
+  "video": [
+   "chat"
+  ],
+  "musica": [
+   "trap"
+  ],
+  "layouts": [
+   "poster_tipografico",
+   "banda_diagonal",
+   "noche_neon"
+  ],
+  "paletas": [
+   "morado_intenso",
+   "degradado_indigo",
+   "claro_lila"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
