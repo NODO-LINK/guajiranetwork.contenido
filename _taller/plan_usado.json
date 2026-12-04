@@ -511,5 +511,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-04": {
+  "angulos": [
+   "plan1",
+   "usos_gamer",
+   "eslogan",
+   "correo"
+  ],
+  "video": [
+   "checklist"
+  ],
+  "musica": [
+   "gaitera"
+  ],
+  "layouts": [
+   "burbuja_mensaje",
+   "numero_gigante",
+   "comparativa_columnas"
+  ],
+  "paletas": [
+   "noche",
+   "blanco_negro_acento",
+   "lila_suave"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
