@@ -538,5 +538,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-05": {
+  "angulos": [
+   "web",
+   "instalacion",
+   "usd_bs",
+   "empresa_local"
+  ],
+  "video": [
+   "hilo_de_luz"
+  ],
+  "musica": [
+   "house"
+  ],
+  "layouts": [
+   "lista_checks",
+   "minimal_blanco",
+   "pasos_numerados"
+  ],
+  "paletas": [
+   "degradado_indigo",
+   "morado_intenso",
+   "claro_lila"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
