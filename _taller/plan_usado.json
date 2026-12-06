@@ -565,5 +565,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-06": {
+  "angulos": [
+   "usos_familia",
+   "consejo_router",
+   "cambio_plan",
+   "reporta_pago"
+  ],
+  "video": [
+   "pantalla_dividida"
+  ],
+  "musica": [
+   "lofi"
+  ],
+  "layouts": [
+   "titular_editorial",
+   "marco_hilo",
+   "tarjeta_central"
+  ],
+  "paletas": [
+   "noche",
+   "blanco_negro_acento",
+   "lila_suave"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
