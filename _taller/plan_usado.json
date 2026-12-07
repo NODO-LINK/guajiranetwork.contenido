@@ -592,5 +592,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-07": {
+  "angulos": [
+   "plan2",
+   "cobertura",
+   "consejo_reinicio",
+   "usos_casa"
+  ],
+  "video": [
+   "zoom_tunel"
+  ],
+  "musica": [
+   "gaitera"
+  ],
+  "layouts": [
+   "poster_tipografico",
+   "banda_diagonal",
+   "comparativa_columnas"
+  ],
+  "paletas": [
+   "degradado_indigo",
+   "morado_intenso",
+   "claro_lila"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
