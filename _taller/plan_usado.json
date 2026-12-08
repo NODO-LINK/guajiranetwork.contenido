@@ -619,5 +619,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-08": {
+  "angulos": [
+   "soporte",
+   "consejo_clave",
+   "comparar",
+   "instagram"
+  ],
+  "video": [
+   "velocimetro"
+  ],
+  "musica": [
+   "dembow"
+  ],
+  "layouts": [
+   "noche_neon",
+   "numero_gigante",
+   "burbuja_mensaje"
+  ],
+  "paletas": [
+   "noche",
+   "blanco_negro_acento",
+   "lila_suave"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
