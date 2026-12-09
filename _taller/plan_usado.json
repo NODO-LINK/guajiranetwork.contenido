@@ -646,5 +646,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-09": {
+  "angulos": [
+   "plan1",
+   "usos_gamer",
+   "fibra",
+   "atencion"
+  ],
+  "video": [
+   "barra_carga"
+  ],
+  "musica": [
+   "electro"
+  ],
+  "layouts": [
+   "minimal_blanco",
+   "lista_checks",
+   "pasos_numerados"
+  ],
+  "paletas": [
+   "degradado_indigo",
+   "claro_lila",
+   "lila_suave"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
