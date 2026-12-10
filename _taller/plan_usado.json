@@ -673,5 +673,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-10": {
+  "angulos": [
+   "usd_bs",
+   "consejo_router",
+   "eslogan",
+   "correo"
+  ],
+  "video": [
+   "tipografia_cinetica"
+  ],
+  "musica": [
+   "gaitera"
+  ],
+  "layouts": [
+   "tarjeta_central",
+   "titular_editorial",
+   "marco_hilo"
+  ],
+  "paletas": [
+   "morado_intenso",
+   "blanco_negro_acento",
+   "noche"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
