@@ -700,5 +700,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-11": {
+  "angulos": [
+   "usos_familia",
+   "cambio_plan",
+   "empresa_local",
+   "web"
+  ],
+  "video": [
+   "mosaico"
+  ],
+  "musica": [
+   "trap"
+  ],
+  "layouts": [
+   "banda_diagonal",
+   "comparativa_columnas",
+   "noche_neon"
+  ],
+  "paletas": [
+   "lila_suave",
+   "claro_lila",
+   "degradado_indigo"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
