@@ -727,5 +727,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-12": {
+  "angulos": [
+   "instalacion",
+   "instagram",
+   "reporta_pago",
+   "consejo_reinicio"
+  ],
+  "video": [
+   "maquina_escribir"
+  ],
+  "musica": [
+   "gaitera"
+  ],
+  "layouts": [
+   "poster_tipografico",
+   "burbuja_mensaje",
+   "numero_gigante"
+  ],
+  "paletas": [
+   "blanco_negro_acento",
+   "noche",
+   "morado_intenso"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
