@@ -754,5 +754,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-13": {
+  "angulos": [
+   "usos_casa",
+   "eslogan",
+   "plan2",
+   "consejo_clave"
+  ],
+  "video": [
+   "chat"
+  ],
+  "musica": [
+   "house"
+  ],
+  "layouts": [
+   "lista_checks",
+   "minimal_blanco",
+   "pasos_numerados"
+  ],
+  "paletas": [
+   "claro_lila",
+   "lila_suave",
+   "degradado_indigo"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
