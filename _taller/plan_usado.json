@@ -781,5 +781,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-14": {
+  "angulos": [
+   "cobertura",
+   "comparar",
+   "soporte",
+   "atencion"
+  ],
+  "video": [
+   "checklist"
+  ],
+  "musica": [
+   "gaitera"
+  ],
+  "layouts": [
+   "titular_editorial",
+   "comparativa_columnas",
+   "marco_hilo"
+  ],
+  "paletas": [
+   "noche",
+   "claro_lila",
+   "blanco_negro_acento"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
