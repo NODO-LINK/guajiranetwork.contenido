@@ -808,5 +808,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-15": {
+  "angulos": [
+   "consejo_router",
+   "fibra",
+   "usos_gamer",
+   "plan1"
+  ],
+  "video": [
+   "hilo_de_luz"
+  ],
+  "musica": [
+   "lofi"
+  ],
+  "layouts": [
+   "tarjeta_central",
+   "noche_neon",
+   "poster_tipografico"
+  ],
+  "paletas": [
+   "morado_intenso",
+   "degradado_indigo",
+   "lila_suave"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
