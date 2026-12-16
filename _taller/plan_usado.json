@@ -835,5 +835,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-16": {
+  "angulos": [
+   "cambio_plan",
+   "usos_familia",
+   "usd_bs",
+   "correo"
+  ],
+  "video": [
+   "pantalla_dividida"
+  ],
+  "musica": [
+   "gaitera"
+  ],
+  "layouts": [
+   "banda_diagonal",
+   "numero_gigante",
+   "burbuja_mensaje"
+  ],
+  "paletas": [
+   "blanco_negro_acento",
+   "claro_lila",
+   "noche"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
