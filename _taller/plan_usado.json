@@ -862,5 +862,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-17": {
+  "angulos": [
+   "consejo_reinicio",
+   "reporta_pago",
+   "web",
+   "empresa_local"
+  ],
+  "video": [
+   "zoom_tunel"
+  ],
+  "musica": [
+   "dembow"
+  ],
+  "layouts": [
+   "pasos_numerados",
+   "minimal_blanco",
+   "lista_checks"
+  ],
+  "paletas": [
+   "degradado_indigo",
+   "morado_intenso",
+   "lila_suave"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
