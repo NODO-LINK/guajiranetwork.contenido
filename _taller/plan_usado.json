@@ -889,5 +889,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-18": {
+  "angulos": [
+   "plan2",
+   "usos_casa",
+   "instalacion",
+   "instagram"
+  ],
+  "video": [
+   "velocimetro"
+  ],
+  "musica": [
+   "electro"
+  ],
+  "layouts": [
+   "marco_hilo",
+   "titular_editorial",
+   "comparativa_columnas"
+  ],
+  "paletas": [
+   "noche",
+   "claro_lila",
+   "blanco_negro_acento"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
