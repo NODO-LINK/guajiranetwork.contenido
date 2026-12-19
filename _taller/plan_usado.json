@@ -916,5 +916,32 @@
   "tono": [
    "festivo"
   ]
+ },
+ "2026-12-19": {
+  "angulos": [
+   "cobertura",
+   "correo",
+   "consejo_clave",
+   "eslogan"
+  ],
+  "video": [
+   "barra_carga"
+  ],
+  "musica": [
+   "gaitera"
+  ],
+  "layouts": [
+   "noche_neon",
+   "poster_tipografico",
+   "tarjeta_central"
+  ],
+  "paletas": [
+   "lila_suave",
+   "degradado_indigo",
+   "claro_lila"
+  ],
+  "tono": [
+   "festivo"
+  ]
  }
 }
